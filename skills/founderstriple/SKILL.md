@@ -5,7 +5,7 @@ license: Proprietary. Free to use with a FoundersTriple account. See LICENSE.txt
 compatibility: Needs the FoundersTriple connector (https://founderstriple.com/mcp), signed in to the user's own FoundersTriple account.
 metadata:
   publisher: Signal Fidelity Group
-  version: "1.0.2"
+  version: "1.0.3"
 ---
 
 # FoundersTriple

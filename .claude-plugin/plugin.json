@@ -1,7 +1,7 @@
 {
   "name": "founderstriple",
   "displayName": "FoundersTriple",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "See who ChatGPT, Claude, Google Gemini and Perplexity recommend instead of you, then turn it into positioning, press releases and reporter pitches for the outlets AI cites. Runs FoundersTriple from the AI you already use.",
   "author": {
     "name": "Signal Fidelity Group",
@@ -27,5 +27,8 @@
     "founderstriple"
   ],
   "repository": "https://github.com/abasuprab-png/founderstriple-plugin",
-  "privacyPolicyUrl": "https://founderstriple.com/privacy"
+  "privacyPolicyUrl": "https://founderstriple.com/privacy",
+  "termsOfServiceUrl": "https://founderstriple.com/terms",
+  "supportUrl": "mailto:help@signalfidelitygroup.com",
+  "documentationUrl": "https://founderstriple.com/connect"
 }
