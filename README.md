@@ -39,7 +39,7 @@ Founders and marketing leads who want to be the business AI recommends, and PR, 
 ## Install
 
 - **Claude:** add FoundersTriple from Claude's directory (Customize), or upload this folder under Customize > Plugins, then connect FoundersTriple from the plugin's Connectors tab.
-- **Claude Code:** `/plugin install founderstriple --marketplace abasuprab-png/founderstriple-plugin`
+- **Claude Code:** run `/plugin marketplace add abasuprab-png/founderstriple-plugin`, then `/plugin install founderstriple@founderstriple`.
 - **Agents that support Agent Plugins** (ChatGPT and Codex, Cursor, GitHub Copilot, VS Code and others): install from your app's plugin settings, then sign in when asked.
 - **Skills only:** upload the `skills/founderstriple` folder as a skill and add the connector address separately.
 - **Connector only:** apps that support MCP skills receive this same skill from the connector itself, at `skill://founderstriple/SKILL.md`.
