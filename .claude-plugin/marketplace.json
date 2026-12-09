@@ -1,0 +1,16 @@
+{
+  "name": "founderstriple",
+  "owner": {
+    "name": "Signal Fidelity Group",
+    "url": "https://founderstriple.com"
+  },
+  "description": "FoundersTriple's plugin for Claude: see who AI recommends instead of you and earn the mention.",
+  "plugins": [
+    {
+      "name": "founderstriple",
+      "source": "./",
+      "description": "See who ChatGPT, Claude, Google Gemini and Perplexity recommend instead of you, then turn it into positioning, press releases and reporter pitches for the outlets AI cites. Runs FoundersTriple from the AI you already use.",
+      "version": "1.0.2"
+    }
+  ]
+}

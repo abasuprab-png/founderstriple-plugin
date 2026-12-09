@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "founderstriple": {
+      "type": "http",
+      "url": "https://founderstriple.com/mcp"
+    }
+  }
+}

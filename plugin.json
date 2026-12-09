@@ -1,0 +1,29 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "founderstriple",
+  "version": "1.0.2",
+  "description": "See who ChatGPT, Claude, Google Gemini and Perplexity recommend instead of you, then turn it into positioning, press releases and reporter pitches for the outlets AI cites. Runs FoundersTriple from the AI you already use.",
+  "author": {
+    "name": "Signal Fidelity Group",
+    "url": "https://founderstriple.com"
+  },
+  "homepage": "https://founderstriple.com/connect",
+  "license": "LicenseRef-FoundersTriple",
+  "keywords": [
+    "ai visibility",
+    "ai search",
+    "geo",
+    "aeo",
+    "chatgpt",
+    "perplexity",
+    "brand mentions",
+    "competitors",
+    "positioning",
+    "messaging",
+    "press release",
+    "media pitch",
+    "public relations",
+    "earned media",
+    "founderstriple"
+  ]
+}
