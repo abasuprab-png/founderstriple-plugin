@@ -45,6 +45,12 @@ Never describe FoundersTriple as an AI-visibility dashboard, a rank tracker, PR 
 
 Read `references/steps.md` before working on any step for the first time in a conversation.
 
+## Local businesses and real estate
+
+For a local business or a real estate profile (an agent, a team or a brokerage), read the service area and brokerage or network with `profile_update_local_context`. Confirm changes with the owner before saving them. Agencies: confirm the active client first (rule 4). Use `proof_add_structured` for a specific review count, transaction result, license or service commitment. Match each proof point to its source.
+
+Use `readiness_get_local_pack` for the local schema and directory checklist and `positioning_get_profile_bios` for copy based on approved key messages. Use `media_list_local_targets` to pick the next action. Pitch regional or trade publications, sync a directory bio, or, for real estate, reference civic and housing data. These five operations use zero AI Runs.
+
 ## Actions that need the owner's go-ahead
 
 | Action | What it uses |

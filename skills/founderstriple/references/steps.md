@@ -51,9 +51,9 @@ The plan is 1/3/3: one positioning statement, three key messages people read, an
 | Group | What it means | What to do |
 |---|---|---|
 | Priority Media Targets | Editorial outlets AI cites in this market | Pitch a real milestone. |
-| Research & Standards | Journals, public bodies, standards and programs | Align with them and cite them. Not a pitch target. |
+| Research and Standards | Journals, public bodies, standards and programs | Align with them and cite them. Not a pitch target. |
 | Verify First | Sources not yet confirmed | Confirm the outlet and the right person before any outreach. |
-| Competitor & Vendor Sites | Competitors' and sellers' own pages | Not targets. Read them to understand the field. |
+| Competitor and Vendor Sites | Competitors' and sellers' own pages | Not targets. Read them to understand the field. |
 | Directories, marketplaces, communities | Listings and forums AI cites | Complete or correct the listing. In communities, take part honestly; don't pitch. |
 
 You may research public details for a named source (the right desk, recent coverage). Never invent a reporter or a contact. Name a reporter only when a tool or a public page you read shows them, and say where you found the name.
