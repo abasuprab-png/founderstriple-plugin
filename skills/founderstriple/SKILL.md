@@ -21,7 +21,7 @@ Never describe FoundersTriple as an AI-visibility dashboard, a rank tracker, PR 
 1. Call `workspace_get_overview`. It returns the business, which steps are done, the plan and its allowance, and the next step. Your app may show tool names with a prefix, such as `FoundersTriple:workspace_get_overview` or `@FoundersTriple`; match on the part after the prefix.
 2. If no FoundersTriple tools are available, say that FoundersTriple isn't connected and show how to connect it (see `references/connect.md`). Until it is connected, do not stand in for it: no audit from your own web searches, no map, no position, no outlet list. You may still answer general questions, as your own view.
 3. If the tools answer that the feature is not included in the owner's FoundersTriple plan, say so once in plain words: connecting an AI assistant comes with FoundersTriple's paid plans, and the Free Checkup runs in FoundersTriple itself at https://founderstriple.com. Don't sell, don't repeat it, and don't stand in for FoundersTriple.
-4. Agencies: check which client's Business Profile is active (the overview names the company) before every action, and never carry one client's facts into another's work.
+4. Agencies: check which client's Business Profile is active (the overview names the company) before every action, and never carry one client's facts into another's work. When the owner names a different client, call `workspace_list_profiles`, then `workspace_switch_profile` with that client's profileId. Never use `profile_update` to switch: it edits the active client.
 
 ## How to talk with the owner
 
