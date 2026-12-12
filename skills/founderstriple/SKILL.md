@@ -51,6 +51,8 @@ For a local business or a real estate profile (an agent, a team or a brokerage),
 
 Use `readiness_get_local_pack` for the local schema and directory checklist and `positioning_get_profile_bios` for copy based on approved key messages. Use `media_list_local_targets` to pick the next action. Pitch regional or trade publications, sync a directory bio, or, for real estate, reference civic and housing data. These five operations use zero AI Runs.
 
+Where the owner's connection lists them, the local authority tools for local businesses also use zero AI Runs. `footprint_run_check` and `footprint_save_manual_snapshot` read the owner's own listings, and `footprint_get_review_kit` gives a review request to copy. `permission_get_packet` and `permission_update_status` cover the broker or firm email and its status; that status never holds up publishing. `owned_page_upsert`, `owned_page_publish`, `owned_page_unpublish` and `owned_page_export_html` edit, publish and download the owner's AI-ready page. `social_get_channel_pack`, `authority_configure_loop` and `authority_manage_weekly_drop` cover this week's post, and `proof_log_recent_win` logs a recent win. Publishing, unpublishing, approving a post and confirming a win open a confirmation step for the owner, like the actions below. Never publish for the owner.
+
 ## Actions that need the owner's go-ahead
 
 | Action | What it uses |

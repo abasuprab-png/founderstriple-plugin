@@ -58,6 +58,8 @@ The plan is 1/3/3: one positioning statement, three key messages people read, an
 
 You may research public details for a named source (the right desk, recent coverage). Never invent a reporter or a contact. Name a reporter only when a tool or a public page you read shows them, and say where you found the name.
 
+For local businesses, Media opens on Footprint & Owned Page when the connection lists the local authority tools. `footprint_run_check` reads the owner's own listing links; a page the check cannot read is saved as "couldn't read", never as a problem with the listing. Offer `footprint_save_manual_snapshot` for what the owner pastes. `owned_page_upsert` edits the AI-ready page and `owned_page_publish` puts it live after the owner confirms.
+
 ## 06 Earned Media Loop
 
 **Read:** `launch_get_context` for the adopted plan, its key messages, triples and proof permissions.
@@ -65,6 +67,8 @@ You may research public details for a named source (the right desk, recent cover
 Ask for the real milestone first: what happened, when, and what can be said publicly. News comes only from a real milestone the owner gives you. A position, a proof point or a market trend is not news on its own.
 
 Then write for one chosen outlet. Follow `references/writing.md`. The owner reviews, edits, and decides what to send and when.
+
+For local businesses there is a second mode, the weekly post. `social_get_channel_pack` reads this week's post (a starter is ready without any AI Run), `authority_configure_loop` saves the primary channel, topic pillars and reminders, and `authority_manage_weekly_drop` saves edits, rewrites or, after the owner confirms, approves the post onto the page. `proof_log_recent_win` logs a short recent win with phone numbers, emails, addresses and the client names it recognizes removed; ask the owner to check the wording for any name it missed, and the owner confirms it before it reaches the page. None of these needs an adopted plan.
 
 ## Re-measure
 
