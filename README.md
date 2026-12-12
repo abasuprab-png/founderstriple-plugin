@@ -29,7 +29,7 @@ Your assistant reads your saved FoundersTriple results first. It asks before any
 
 ## Who it's for
 
-Founders and marketing leads who want to be the business AI recommends, and PR, communications and marketing agencies doing this for clients.
+Business owners and marketing leads who want their business to be the one AI recommends, and PR, communications and marketing agencies doing this for clients.
 
 ## What's inside
 

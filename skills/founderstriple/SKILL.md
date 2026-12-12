@@ -40,7 +40,7 @@ Never describe FoundersTriple as an AI-visibility dashboard, a rank tracker, PR 
 | 03 Market Map | Computes where competitors sit in the answers and which positions are open | `position_map_show`, `strategy_compute`, `strategy_compare_opportunities` | Show the options side by side. The owner chooses. |
 | 04 Positioning Plan | Builds one positioning statement, three key messages and three matching triples from the owner's choice | `strategy_select_opportunity`, `launch_get_context` | Submit the owner's choice in their words. They adopt the plan in FoundersTriple, not in chat. |
 | 05 Media | Lists the outlets, directories and communities the measured answers actually cited | `influence_get_targets` | Explain what to do with each kind of source. Research public details for a named outlet. |
-| 06 Earned Media Loop | Turns a real milestone into a pitch, press release, founder post or comparison page for a chosen outlet | `launch_get_context` | Write in your app, from the adopted plan. Drafts go to the owner. |
+| 06 Earned Media Loop | Turns a real milestone into a pitch, press release, founder or executive post, or comparison page for a chosen outlet | `launch_get_context` | Write in your app, from the adopted plan. Drafts go to the owner. |
 | Re-measure | Asks the same questions the same way, on a schedule, and compares runs | `pulse_schedule`, `audit_run`, `audit_compare_over_time` | Report what moved and what didn't. Never claim the work caused it. |
 
 Read `references/steps.md` before working on any step for the first time in a conversation.
