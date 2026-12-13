@@ -32,7 +32,7 @@ The map is computed from the answers FoundersTriple collected: where competitors
 
 **Computing openings:** `strategy_compute` needs the owner's yes. It uses no AI Run.
 
-**Comparing:** for each opening, keep these visible: how open it is, how well it fits the business, which customer questions back it, the nearest competitor, and whether the owner's proof backs each side today (Backed by Your Proof) or the side is a Target to Earn. A recommendation is advice. The owner chooses.
+**Comparing:** for each opening, keep these visible: what the business would be known for, how open it is, how well it fits the business, which customer questions back it, the nearest competitor, and whether the owner's proof backs it today (Backed by Your Proof) or it is a Target to Earn. An opening has no triples yet: those are written into the plan after the owner chooses one. A recommendation is advice. The owner chooses.
 
 ## 04 Positioning Plan
 
