@@ -1,17 +1,8 @@
-# Connecting FoundersTriple
+# When FoundersTriple isn't connected
 
-Use this when FoundersTriple's tools are missing. App menus change, so describe the path in general terms and point the owner to their app's own help if the wording differs.
+Use this when FoundersTriple's tools are missing.
 
-**Connector address:** `https://founderstriple.com/mcp`
-**Setup guide:** https://founderstriple.com/connect
-
-The owner signs in with the FoundersTriple account that holds their Business Profile. Nothing needs to be copied or pasted besides the address.
-
-- **Claude:** add FoundersTriple from the directory if it's listed there. Otherwise add a custom connector with the address above and sign in. The FoundersTriple plugin installs the connector and this skill together.
-- **ChatGPT:** add FoundersTriple from the app or plugin directory if it's listed there. Otherwise add it as a custom app with the address above (this may need developer mode, depending on the plan) and sign in. Then select FoundersTriple in a chat.
-- **Gemini:** eligible personal accounts can add a custom app with the address above under Connected Apps.
-- **Coding and work agents** (Codex, Cursor, GitHub Copilot, VS Code and others): add the address as a remote MCP server, or install the FoundersTriple plugin, and sign in when prompted.
-
-Apps that support MCP skills also receive this skill from the connector itself. After connecting, start again with `workspace_get_overview`.
-
-Connecting an AI assistant comes with FoundersTriple's paid plans. If the owner has no FoundersTriple account yet, the Free Checkup at https://founderstriple.com runs one free baseline across all four AI assistants, in FoundersTriple itself.
+1. Tell the owner, in one sentence, that FoundersTriple isn't connected in this chat, so you can't read their saved results or run any step.
+2. Ask them to connect FoundersTriple in their AI app, using the FoundersTriple account that holds their Business Profile. If FoundersTriple came as a plugin, its connector is already part of it and only needs connecting to their account. Otherwise the connector address is `https://founderstriple.com/mcp`, and the steps for each app are on FoundersTriple's setup guide at https://founderstriple.com/connect. App menus change, so give them the guide rather than describing menus from memory.
+3. Connecting an AI assistant comes with FoundersTriple's paid plans. If the owner has no FoundersTriple account yet, the Free Checkup at https://founderstriple.com runs one free baseline across all four AI assistants, in FoundersTriple itself.
+4. Once it's connected, start again with `workspace_get_overview`.

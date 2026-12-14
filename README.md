@@ -33,22 +33,16 @@ Business owners and marketing leads who want their business to be the one AI rec
 
 ## What's inside
 
-- **The connector** (`.mcp.json`, `mcp.json`): a link to `https://founderstriple.com/mcp`. You sign in with your own FoundersTriple account. Connecting an AI assistant comes with FoundersTriple's paid plans; the Free Checkup runs on the website.
+- **The connector** (`.mcp.json`): FoundersTriple's server at `https://founderstriple.com/mcp`, used with your own FoundersTriple account. Connecting an AI assistant comes with FoundersTriple's paid plans; the Free Checkup runs on the website.
 - **The skill** (`skills/founderstriple/`): instructions that tell your assistant when to use FoundersTriple, in what order, what needs your go-ahead, and how to write from your adopted plan.
 
-## Install
+## Getting started
 
-- **Claude:** add FoundersTriple from Claude's directory (Customize), or upload this folder under Customize > Plugins, then connect FoundersTriple from the plugin's Connectors tab.
-- **Claude Code:** run `/plugin marketplace add abasuprab-png/founderstriple-plugin`, then `/plugin install founderstriple@founderstriple`.
-- **Agents that support Agent Plugins** (ChatGPT and Codex, Cursor, GitHub Copilot, VS Code and others): install from your app's plugin settings, then sign in when asked.
-- **Skills only:** upload the `skills/founderstriple` folder as a skill and add the connector address separately.
-- **Connector only:** apps that support MCP skills receive this same skill from the connector itself, at `skill://founderstriple/SKILL.md`.
-
-Full guide: https://founderstriple.com/connect
+Add FoundersTriple from Claude's directory, then connect it to your FoundersTriple account when Claude asks. Then ask one of the questions above.
 
 ## Data
 
-The skill is instructions only; it runs no code and contacts nothing. The connector is the only thing that sends data, and it sends it to one place: `https://founderstriple.com/mcp`, under your own account. It reads your saved workspace, and it runs an audit or saves a change only after you confirm. It does not send anything to other services. Privacy policy: https://founderstriple.com/privacy · Terms: https://founderstriple.com/terms
+The skill is instructions only; it runs no code and contacts nothing. The connector is the only part that sends data, and it sends it to one place: `https://founderstriple.com/mcp`, under your own FoundersTriple account. It reads your saved workspace, and it runs an audit or saves a change only after you confirm. It sends nothing to other services. Privacy policy: https://founderstriple.com/privacy · Terms: https://founderstriple.com/terms
 
 ## License
 
