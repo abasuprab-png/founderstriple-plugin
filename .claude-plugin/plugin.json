@@ -1,8 +1,8 @@
 {
   "name": "founderstriple",
   "displayName": "FoundersTriple",
-  "version": "1.0.4",
-  "description": "See who ChatGPT, Claude, Google Gemini and Perplexity recommend instead of you, then turn it into positioning, press releases and reporter pitches for the outlets AI cites. Runs FoundersTriple from the AI you already use.",
+  "version": "1.0.5",
+  "description": "See how ChatGPT, Claude, Google Gemini and Perplexity answer your customers' questions: who they name and which sources they cite. Then build a positioning plan from your own proof and draft press releases, reporter pitches and posts from it. Runs FoundersTriple from the AI you already use.",
   "author": {
     "name": "Signal Fidelity Group",
     "url": "https://founderstriple.com"

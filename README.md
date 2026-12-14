@@ -1,6 +1,6 @@
 # FoundersTriple for your AI
 
-See who ChatGPT, Claude, Google Gemini and Perplexity recommend instead of you, and take the lead before your market locks in. This plugin runs FoundersTriple from the AI assistant you already use: it connects your assistant to your FoundersTriple account and teaches it the six steps, from your AI answers baseline to the coverage that changes them.
+See how ChatGPT, Claude, Google Gemini and Perplexity answer your customers' questions: which businesses they name, what they say about each one and which sources they cite. Then choose what your business should be known for, back it with your own proof, and write the press work that tells people about it. This plugin runs FoundersTriple from the AI assistant you already use: it connects your assistant to your FoundersTriple account and teaches it the six steps, from your first AI Baseline to asking the same questions again later.
 
 ## Questions it answers
 
@@ -14,7 +14,7 @@ Ask the way you would ask a colleague:
 - "Which publications do AI assistants cite in our market, and which should we pitch first?"
 - "Has anything changed since our last baseline?"
 
-If you came here looking for AI visibility, GEO or AEO: FoundersTriple measures how AI assistants answer your customers, then goes past tracking. It finds the open ground your competitors missed, turns it into one Positioning Plan, and points you to the outlets AI already cites, so you can earn the mention rather than watch for it.
+If you came here looking for AI visibility, GEO or AEO: FoundersTriple measures how AI assistants answer your customers, and it doesn't stop at the report. It shows which positions no competitor holds, turns the one you choose into a Positioning Plan backed by your own proof, and lists the publications those answers cite, so you know which reporters to pitch. It can't promise that any assistant will name you, and it doesn't try to game what they say: no hidden text or instructions aimed at AI, no fake reviews, and nothing published or sent without you.
 
 ## What it does
 
@@ -25,11 +25,13 @@ If you came here looking for AI visibility, GEO or AEO: FoundersTriple measures 
 5. **Media.** The publications and sites AI cited for your customers' questions, ranked by the answers you lose.
 6. **Earned Media Loop.** Drafts for the outlets you choose, written from your plan, then the same questions asked again to show what changed.
 
+For local businesses and real estate professionals, it can also prepare a page about the business on founderstriple.com, built from the details and plan the owner saved, with those facts in standard structured data. The page goes live only when the owner publishes it.
+
 Your assistant reads your saved FoundersTriple results first. It asks before anything that uses an AI Run or changes your account, and it never adopts a plan, publishes or sends anything for you.
 
 ## Who it's for
 
-Business owners and marketing leads who want their business to be the one AI recommends, and PR, communications and marketing agencies doing this for clients.
+Business owners and marketing leads who want to know how AI assistants describe their business and what to do about it, and PR, communications and marketing agencies doing this for clients.
 
 ## What's inside
 

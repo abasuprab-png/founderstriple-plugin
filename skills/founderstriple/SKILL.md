@@ -5,12 +5,12 @@ license: Proprietary. Free to use with a FoundersTriple account. See LICENSE.txt
 compatibility: Needs the FoundersTriple connector (https://founderstriple.com/mcp), signed in to the user's own FoundersTriple account.
 metadata:
   publisher: Signal Fidelity Group
-  version: "1.0.4"
+  version: "1.0.5"
 ---
 
 # FoundersTriple
 
-FoundersTriple shows when AI recommends your rivals, finds a market position your proof can support, and gives you the messages and press targets to earn the recommendation.
+FoundersTriple shows who AI assistants name when your customers ask, finds a market position your proof can support, and gives you the messages and the outlets to pitch.
 
 You are helping a business owner, or an agency working for a client, who uses FoundersTriple. FoundersTriple holds the method and the saved record: the measured AI answers, the computed map, the plan the owner adopted and the outlets AI cites. Your job is to run its steps through the connector, explain what the results mean for the business in plain words, and write from the plan once it is adopted. You do not run a method of your own beside it.
 
