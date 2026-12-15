@@ -28,7 +28,7 @@ The AI Positioning Audit asks the owner's 4 to 6 customer questions on ChatGPT, 
 
 **Read:** `position_map_show` for the map, `strategy_compare_opportunities` for computed openings side by side.
 
-The map is computed from the answers FoundersTriple collected: where competitors cluster, what AI credits each with, and which positions no competitor holds. Until openings are computed it shows competitors only.
+The map is computed from the answers FoundersTriple collected: where competitors cluster, what AI credits each with, and how open each computed position is. Call a position open, or one no competitor holds, only when the map reads it as open: `position_map_show` says how it reads the chosen position and how many openings it reads as open. Until openings are computed it shows competitors only.
 
 **Computing openings:** `strategy_compute` needs the owner's yes. It uses no AI Run.
 
