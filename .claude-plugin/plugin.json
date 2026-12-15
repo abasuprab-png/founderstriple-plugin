@@ -1,13 +1,14 @@
 {
   "name": "founderstriple",
   "displayName": "FoundersTriple",
-  "version": "1.0.6",
+  "version": "1.0.7",
   "description": "See how ChatGPT, Claude, Google Gemini and Perplexity answer your customers' questions: who they name and which sources they cite. Then build a positioning plan from your own proof and draft press releases, reporter pitches and posts from it. Runs FoundersTriple from the AI you already use.",
   "author": {
     "name": "Signal Fidelity Group",
     "url": "https://founderstriple.com"
   },
   "homepage": "https://founderstriple.com/connect",
+  "icon": "./.claude-plugin/icon.png",
   "license": "LicenseRef-FoundersTriple",
   "keywords": [
     "ai visibility",
