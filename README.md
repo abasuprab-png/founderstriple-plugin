@@ -35,7 +35,7 @@ Business owners and marketing leads who want to know how AI assistants describe 
 
 ## What's inside
 
-- **The connector** (`.mcp.json`): FoundersTriple's server at `https://founderstriple.com/mcp`, used with your own FoundersTriple account. Connecting an AI assistant comes with FoundersTriple's paid plans; the Free Checkup runs on the website.
+- **The connector**: FoundersTriple's server at `https://founderstriple.com/mcp`, used with your own FoundersTriple account. Connecting an AI assistant comes with FoundersTriple's paid plans; the Free Checkup runs on the website.
 - **The skill** (`skills/founderstriple/`): instructions that tell your assistant when to use FoundersTriple, in what order, what needs your go-ahead, and how to write from your adopted plan.
 
 ## Getting started

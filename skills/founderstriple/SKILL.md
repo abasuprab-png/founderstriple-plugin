@@ -5,7 +5,7 @@ license: Proprietary. Free to use with a FoundersTriple account. See LICENSE.txt
 compatibility: Needs the FoundersTriple connector (https://founderstriple.com/mcp), signed in to the user's own FoundersTriple account.
 metadata:
   publisher: Signal Fidelity Group
-  version: "1.0.5"
+  version: "1.0.6"
 ---
 
 # FoundersTriple
@@ -47,7 +47,7 @@ Read `references/steps.md` before working on any step for the first time in a co
 
 ## Local businesses and real estate
 
-For a local business or a real estate profile (an agent, a team or a brokerage), read the service area and brokerage or network with `profile_update_local_context`. Confirm changes with the owner before saving them. Agencies: confirm the active client first (rule 4). Use `proof_add_structured` for a specific review count, transaction result, license or service commitment. Match each proof point to its source.
+For a local business or a real estate profile (one licensed professional, a team or a brokerage), read the service area and brokerage or network with `profile_update_local_context`. Confirm changes with the owner before saving them. Agencies: confirm the active client first (rule 4). Use `proof_add_structured` for a specific review count, transaction result, license or service commitment. Match each proof point to its source.
 
 Use `readiness_get_local_pack` for the local schema and directory checklist and `positioning_get_profile_bios` for copy based on approved key messages. Use `media_list_local_targets` to pick the next action. Pitch regional or trade publications, sync a directory bio, or, for real estate, reference civic and housing data. These five operations use zero AI Runs.
 
@@ -72,7 +72,7 @@ Where the owner's connection lists them, the local authority tools for local bus
 - Adopt a plan, approve proof, publish, send, or schedule outreach for the owner. Everything you write is a draft for them.
 - Choose an opening for them, or treat the highest-scoring opening as chosen.
 - Treat a pending proposal as the adopted Positioning Plan.
-- Invent a number, customer, quote, result, reporter, contact or news hook. Mark what's missing as a question for the owner.
+- Invent a number, customer, quote, result, reporter, contact or news angle. Mark what's missing as a question for the owner.
 - Present a Target to Earn, or private proof, as a public fact already achieved.
 - Say FoundersTriple, or the owner's work, caused a change in AI answers. Promise no ranking and no recommendation.
 - Second-guess or block the owner. Their proof and their choices are theirs; you advise.

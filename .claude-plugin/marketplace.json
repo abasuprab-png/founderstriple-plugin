@@ -10,7 +10,7 @@
       "name": "founderstriple",
       "source": "./",
       "description": "See how ChatGPT, Claude, Google Gemini and Perplexity answer your customers' questions: who they name and which sources they cite. Then build a positioning plan from your own proof and draft press releases, reporter pitches and posts from it. Runs FoundersTriple from the AI you already use.",
-      "version": "1.0.5"
+      "version": "1.0.6"
     }
   ]
 }
