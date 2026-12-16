@@ -60,7 +60,7 @@ You may research public details for a named source (the right desk, recent cover
 
 For local businesses, Media opens on Footprint & Owned Page when the connection lists the local authority tools. `footprint_run_check` reads the owner's own listing links; a page the check cannot read is saved as "couldn't read", never as a problem with the listing. Offer `footprint_save_manual_snapshot` for what the owner pastes. `owned_page_upsert` edits the AI-ready page and `owned_page_publish` puts it live after the owner confirms.
 
-## 06 Earned Media Loop
+## 06 Earned Visibility Loop
 
 **Read:** `launch_get_context` for the adopted plan, its key messages, triples and proof permissions.
 

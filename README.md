@@ -23,7 +23,7 @@ If you came here looking for AI visibility, GEO or AEO: FoundersTriple measures 
 3. **Market Map.** Places your competitors by what AI says about them and computes the open positions.
 4. **Positioning Plan.** One positioning sentence, three key messages and three matching statements AI can read.
 5. **Media.** The publications and sites AI cited for your customers' questions, ranked by the answers you lose.
-6. **Earned Media Loop.** Drafts for the outlets you choose, written from your plan, then the same questions asked again to show what changed.
+6. **Earned Visibility Loop.** Drafts for the outlets you choose, written from your plan, then the same questions asked again to show what changed.
 
 For local businesses and real estate professionals, it can also prepare a page about the business on founderstriple.com, built from the details and plan the owner saved, with those facts in standard structured data. The page goes live only when the owner publishes it.
 
