@@ -58,7 +58,7 @@ The plan is 1/3/3: one positioning statement, three key messages people read, an
 
 You may research public details for a named source (the right desk, recent coverage). Never invent a reporter or a contact. Name a reporter only when a tool or a public page you read shows them, and say where you found the name.
 
-For local businesses, Media opens on Footprint & Owned Page when the connection lists the local authority tools. `footprint_run_check` reads the owner's own listing links; a page the check cannot read is saved as "couldn't read", never as a problem with the listing. Offer `footprint_save_manual_snapshot` for what the owner pastes. `owned_page_upsert` edits the AI-ready page and `owned_page_publish` puts it live after the owner confirms.
+For local businesses, Media has a Listing sites tab (one row per listing site) and a Your AI-ready page tab when the connection lists the local authority tools. `footprint_run_check` reads the owner's own listing links; a page the check cannot read is saved as "couldn't read", never as a problem with the listing. Offer `footprint_save_manual_snapshot` for what the owner pastes. `owned_page_upsert` edits the AI-ready page and `owned_page_publish` puts it live after the owner confirms.
 
 ## 06 Earned Visibility Loop
 
