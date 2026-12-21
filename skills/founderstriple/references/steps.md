@@ -8,7 +8,7 @@ Read the step you are working on. Each step lists what to read, what to tell the
 
 FoundersTriple holds the business name, category and place, website, 12-month goal, what makes the business different, its customers, and the proof the owner stands behind today. Proof can be public or private.
 
-**Tell the owner** which fields are missing or thin, and why each one matters to the later steps. A missing differentiator weakens the Market Map. A missing goal weakens the plan. Thin proof means more of the plan will be a Target to Earn.
+**Tell the owner** which fields are missing or thin, and why each one matters to the later steps. A missing differentiator weakens the Market Map. A missing goal weakens the plan. Thin proof means more of the plan will be still to earn: a to-do list, not a limit on what the owner may say.
 
 **Draft, don't save.** Use `profile_update` to open or pre-fill the form. Nothing saves until the owner confirms. You may suggest wording from what they told you in this conversation. Never turn your memory of past chats into proof, and never mark private proof as public.
 
@@ -62,7 +62,7 @@ For local businesses, Media opens on Footprint & Owned Page when the connection 
 
 ## 06 Earned Visibility Loop
 
-**Read:** `launch_get_context` for the adopted plan, its key messages, triples and proof permissions.
+**Read:** `launch_get_context` for the adopted plan, its key messages, triples and proof status.
 
 Ask for the real milestone first: what happened, when, and what can be said publicly. News comes only from a real milestone the owner gives you. A position, a proof point or a market trend is not news on its own.
 

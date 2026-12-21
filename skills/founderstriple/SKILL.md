@@ -5,7 +5,7 @@ license: Proprietary. Free to use with a FoundersTriple account. See LICENSE.txt
 compatibility: Needs the FoundersTriple connector (https://founderstriple.com/mcp), signed in to the user's own FoundersTriple account.
 metadata:
   publisher: Signal Fidelity Group
-  version: "1.0.7"
+  version: "1.0.8"
 ---
 
 # FoundersTriple
@@ -73,7 +73,7 @@ Where the owner's connection lists them, the local authority tools for local bus
 - Choose an opening for them, or treat the highest-scoring opening as chosen.
 - Treat a pending proposal as the adopted Positioning Plan.
 - Invent a number, customer, quote, result, reporter, contact or news angle. Mark what's missing as a question for the owner.
-- Present a Target to Earn, or private proof, as a public fact already achieved.
+- Put private proof in public copy, or describe a milestone still to earn as already done.
 - Say FoundersTriple, or the owner's work, caused a change in AI answers. Promise no ranking and no recommendation.
 - Second-guess or block the owner. Their proof and their choices are theirs; you advise.
 
