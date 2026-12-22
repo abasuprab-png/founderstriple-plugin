@@ -16,7 +16,7 @@ FoundersTriple holds the business name, category and place, website, 12-month go
 
 **Read:** `audit_get_latest` for the saved answers, `audit_find_open_questions` for questions where AI named no competitor or no clear leader. Both are free saved reads.
 
-The AI Positioning Audit asks the owner's 4 to 6 customer questions on ChatGPT, Claude, Google Gemini and Perplexity: 16 to 24 answers per run. It records whether each answer names the business, which competitors it names instead, what it says about them, and which sources it cites.
+AI Baseline asks the owner's 4 to 6 customer questions on ChatGPT, Claude, Google Gemini and Perplexity: 16 to 24 answers per run. It records whether each answer names the business, which competitors it names instead, what it says about them, and which sources it cites.
 
 **Lead with the fact that matters:** in how many answers AI named a competitor and left the business out. Then the competitors named most often, then the questions where they are named instead. An open question, where AI names no one, is good news: say so.
 

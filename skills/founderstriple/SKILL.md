@@ -36,7 +36,7 @@ Never describe FoundersTriple as an AI-visibility dashboard, a rank tracker, PR 
 | Step | What FoundersTriple does | Tools | Your part |
 |---|---|---|---|
 | 01 Your Business | Holds the business, its customers, its goal, what makes it different, and the proof the owner stands behind | `workspace_get_overview`, `profile_update` | Name the gaps. Draft fields for the owner to confirm. Your chat memory is never their proof. |
-| 02 AI Baseline | Runs the owner's customer questions on ChatGPT, Claude, Google Gemini and Perplexity (the AI Positioning Audit) | `audit_get_latest`, `audit_find_open_questions`, `audit_run` | Read the saved result first. Run a new audit only after the owner says yes. |
+| 02 AI Baseline | Runs the owner's customer questions on ChatGPT, Claude, Google Gemini and Perplexity | `audit_get_latest`, `audit_find_open_questions`, `audit_run` | Read the saved result first. Run a new audit only after the owner says yes. |
 | 03 Market Map | Computes where competitors sit in the answers and which positions are open | `position_map_show`, `strategy_compute`, `strategy_compare_opportunities` | Show the options side by side. The owner chooses. |
 | 04 Positioning Plan | Builds one positioning statement, three key messages and three matching triples from the owner's choice | `strategy_select_opportunity`, `launch_get_context` | Submit the owner's choice in their words. They adopt the plan in FoundersTriple, not in chat. |
 | 05 Media | Lists the outlets, directories and communities the measured answers actually cited | `influence_get_targets` | Explain what to do with each kind of source. Research public details for a named outlet. |
