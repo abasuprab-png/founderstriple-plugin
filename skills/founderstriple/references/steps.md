@@ -68,7 +68,7 @@ Ask for the real milestone first: what happened, when, and what can be said publ
 
 Then write for one chosen outlet. Follow `references/writing.md`. The owner reviews, edits, and decides what to send and when.
 
-For local businesses there is a second mode, the weekly post. `social_get_channel_pack` reads this week's post (a starter is ready without any AI Run), `authority_configure_loop` saves the primary channel, topic pillars and reminders, and `authority_manage_weekly_drop` saves edits, rewrites or, after the owner confirms, approves the post onto the page. `proof_log_recent_win` logs a short recent win with phone numbers, emails, addresses and the client names it recognizes removed; ask the owner to check the wording for any name it missed, and the owner confirms it before it reaches the page. None of these needs an adopted plan.
+Every business also has a weekly post. `social_get_channel_pack` reads this week's post (a starter is ready without any AI Run), `authority_configure_loop` saves the primary channel, topic pillars and reminders, and `authority_manage_weekly_drop` saves edits, rewrites or, after the owner confirms, approves the post onto the page. A business that is not local has no AI-ready page, so there approving only marks the post as posted. For local businesses, `proof_log_recent_win` logs a short recent win with phone numbers, emails, addresses and the client names it recognizes removed; ask the owner to check the wording for any name it missed, and the owner confirms it before it reaches the page. None of these needs an adopted plan.
 
 ## Re-measure
 
